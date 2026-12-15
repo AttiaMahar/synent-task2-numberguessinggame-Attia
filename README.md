@@ -87,6 +87,6 @@ python -m unittest -v
 
 ## Author
 
-Made by **<Your Name>** for the Synent Technologies Python Internship.
+Made by **Attia** for the Synent Technologies Python Internship.
 
 `#internship #python #programming #technology`
